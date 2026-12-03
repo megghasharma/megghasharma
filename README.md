@@ -30,34 +30,38 @@ My MSc consultancy project on Enterprise Mobility recommended moving the company
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://megghasharma.github.io/churn-predictor-ai/"><img src="assets/churn.gif" alt="Recording of the Churn Predictor dashboard: churn by segment, example predictions and model performance"></a>
+<a href="https://megghasharma.github.io/churn-predictor-ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/covers/churn-dark.svg"><img src="assets/covers/churn-light.svg" alt="Illustration: customers of a car rental company, one walking away, feed a churn model; a dashboard dial shows churn risk and a suggested retention action." width="100%"></picture></a>
 <h3><a href="https://github.com/megghasharma/churn-predictor-ai">Customer Churn Predictor</a></h3>
 Churn model for 2,500 synthetic car rental customers (ROC-AUC 0.816 on held-out data), with Claude API retention suggestions and a four-page Streamlit app.
 <br><br>
 <a href="https://megghasharma.github.io/churn-predictor-ai/"><b>Live dashboard</b></a> · <a href="https://github.com/megghasharma/churn-predictor-ai">Code</a>
+<details><summary>Watch the dashboard demo</summary><br><a href="https://megghasharma.github.io/churn-predictor-ai/"><img src="assets/churn.gif" alt="Recording of the Churn Predictor dashboard: churn by segment, example predictions and model performance"></a></details>
 </td>
 <td width="50%" valign="top">
-<a href="https://megghasharma.github.io/credit-risk-ai/"><img src="assets/credit.gif" alt="Recording of the Credit Risk Scoring dashboard: live scoring in the browser, decision reports and model performance"></a>
+<a href="https://megghasharma.github.io/credit-risk-ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/covers/credit-dark.svg"><img src="assets/covers/credit-light.svg" alt="Illustration: a bank, a stack of coins and a loan application stamped approve or decline; a card shows the default rate falling as the credit score rises." width="100%"></picture></a>
 <h3><a href="https://github.com/megghasharma/credit-risk-ai">Credit Risk Scoring Engine</a></h3>
 Default-risk model for 1,500 synthetic small-business loans (ROC-AUC 0.84 in cross-validation, 0.78 on held-out data), with plain-English decision reports. The dashboard runs the real model in the browser.
 <br><br>
 <a href="https://megghasharma.github.io/credit-risk-ai/"><b>Live dashboard</b></a> · <a href="https://github.com/megghasharma/credit-risk-ai">Code</a>
+<details><summary>Watch the dashboard demo</summary><br><a href="https://megghasharma.github.io/credit-risk-ai/"><img src="assets/credit.gif" alt="Recording of the Credit Risk Scoring dashboard: live scoring in the browser, decision reports and model performance"></a></details>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://megghasharma.github.io/business-insights-agent/"><img src="assets/agent.gif" alt="Recording of the Business Insights Agent walkthrough: the agent calls pandas tools to answer business questions"></a>
+<a href="https://megghasharma.github.io/business-insights-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/covers/agent-dark.svg"><img src="assets/covers/agent-light.svg" alt="Illustration: a friendly robot agent is asked which region has the highest profit margin, calls pandas tools on a sales table and answers with a bar chart of margin by region." width="100%"></picture></a>
 <h3><a href="https://github.com/megghasharma/business-insights-agent">Business Insights Agent</a></h3>
 Agent that answers plain-English business questions about a sales dataset. Claude chooses which pandas tools to run, then explains what it found.
 <br><br>
 <a href="https://megghasharma.github.io/business-insights-agent/"><b>Walkthrough</b></a> · <a href="https://github.com/megghasharma/business-insights-agent">Code</a>
+<details><summary>Watch the walkthrough demo</summary><br><a href="https://megghasharma.github.io/business-insights-agent/"><img src="assets/agent.gif" alt="Recording of the Business Insights Agent walkthrough: the agent calls pandas tools to answer business questions"></a></details>
 </td>
 <td width="50%" valign="top">
-<a href="https://megghasharma.github.io"><img src="assets/portfolio.png" alt="Portfolio site: research interests, projects and background"></a>
+<a href="https://megghasharma.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/covers/research-dark.svg"><img src="assets/covers/research-light.svg" alt="Illustration: a manager at a desk sees a churn prediction, an explanation and two choices, offer retention or wait; the research question is whether the explanation leads to a better decision." width="100%"></picture></a>
 <h3><a href="https://megghasharma.github.io">Portfolio and research focus</a></h3>
 My proposed PhD project and where the question came from, my background, and interactive charts comparing the models above.
 <br><br>
 <a href="https://megghasharma.github.io"><b>megghasharma.github.io</b></a>
+<details><summary>See the site</summary><br><a href="https://megghasharma.github.io"><img src="assets/portfolio.png" alt="Portfolio site: research interests, projects and background"></a></details>
 </td>
 </tr>
 </table>
